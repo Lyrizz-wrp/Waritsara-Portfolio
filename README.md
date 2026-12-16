@@ -1,4 +1,4 @@
-<h1 align="center" style="color:#007ACC;">👩‍💻 Waritsara Panla</h1>
+<h1 align="center" style="color:#007ACC;">👩‍💻 Lydia Waritsara </h1>
 <p align="center">
   <strong>Data Analyst | Statistics Graduate  </strong><br/>
   <em>Driven by data, inspired by inclusion</em>
@@ -8,7 +8,7 @@
 
 ## 🧭 About Me
 
-Hi! I'm Waritsara, a recent graduate in Statistics and Data Science from Khon Kaen University 🇹🇭.  
+Hi! I'm Lydia, a recent graduate in Statistics and Data Science from Khon Kaen University 🇹🇭.  
 I enjoy working with data to generate practical insights, build interactive tools, and communicate results clearly — especially for Thai users.
 
 ✨ Highlights:
